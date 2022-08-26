@@ -4,7 +4,7 @@ import TheWelcome from "./components/TheWelcome.vue";
 </script>
 
 <template>
-  <header>
+  <!-- <header>
     <img
       alt="Vue logo"
       class="logo"
@@ -20,7 +20,8 @@ import TheWelcome from "./components/TheWelcome.vue";
 
   <main>
     <TheWelcome />
-  </main>
+  </main> -->
+  <h1> Hello World!</h1>
 </template>
 
 <style scoped>
